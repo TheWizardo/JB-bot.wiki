@@ -27,7 +27,6 @@ Now you can download the files from the project page and place them all under th
 * client_secrets.json
 * quickstart_drv.py
 * quickstart_cal.py
-* JBbot-175e03ef959f.json
 * JB.csv
 
 **MAKE SURE THE CSV FILE IS SAVED AS UTF8!**
