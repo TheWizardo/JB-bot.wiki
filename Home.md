@@ -20,6 +20,9 @@ First, open the CMD.  (Press 'WIN' key + R and type "cmd") And type the followin
 ## Having the correct files
 Now you can download the files from the project page and place them all under the same directory with 'bot.py':
 * bot.py
+* helpers.py
+* bot_init.py
+* JBer.py
 * client_secret.json
 * client_secrets.json
 * quickstart_drv.py
