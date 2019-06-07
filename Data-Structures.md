@@ -28,6 +28,12 @@ The JBer class contains all the needed info about any JBer.
 * Key: "JBer" (str). Value: _JBer Class Object_ (JBer) – the information of the new JBer.
 * Key: "stage" (str). Value: _stage_ (int) – indicator of which field to ask about.
 
+## Nameies dictionary
+`{_id_: _letter_}`
+***
+
+* Key: _id_ (str); the id of the new JBer. Value: _letter_ (str); the first of the name searched
+
 ## Editing dictionary
 `{_id_:{"JBer":_JBer Class Object_, "field":_parameter_, "change":_change_}}`
 ***
